@@ -1,17 +1,17 @@
 ---
-title: Ottimizzazione delle intestazioni H1 e dei tag Meta
-description: Scopri il ruolo delle intestazioni H1 e dei metatag, quindi rivedi le raccomandazioni di ASO.
+title: 'Backlink interrotti: connessioni perse per revisione e indirizzo'
+description: Spiega i backlink interrotti, perché sono importanti e come rivedere le azioni consigliate da Adobe Sites Optimizer.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '117'
+source-wordcount: '126'
 ht-degree: 2%
 ---
-# Ottimizzazione delle intestazioni H1 e dei tag Meta
+# Backlink interrotti: connessioni perse per revisione e indirizzo
 
 [!BADGE In arrivo]{type=Informative tooltip="Questa lezione arriverà presto. Controlla la disponibilità di aggiornamenti."}
 
@@ -24,8 +24,8 @@ Questa lezione illustra l’opportunità, illustra il flusso di lavoro supportat
 
 ## Argomenti trattati
 
-* Scopri il ruolo delle intestazioni H1 e dei metatag, quindi rivedi le raccomandazioni di ASO.
+* Spiega i backlink interrotti, perché sono importanti e come rivedere le azioni consigliate da Adobe Sites Optimizer.
 
-![Video in arrivo: ottimizzazione di intestazioni H1 e tag Meta](../assets/coming-soon.png)
+![Video in arrivo: backlink interrotti: controlla e indirizzi connessioni perse](../assets/coming-soon.png)
 
 Per istruzioni e requisiti dettagliati, consulta la [documentazione di Sites Optimizer](../../documentation/overview.md).

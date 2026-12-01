@@ -1,17 +1,17 @@
 ---
-title: 'Aggiornamento dei contenuti: quando e perché aggiornare le pagine'
-description: Scopri cosa rende i contenuti obsoleti e come ASO ti aiuta a identificare le pagine che potrebbero richiedere attenzione.
+title: 'Correzione automatica in Source: rivedi e applica le ottimizzazioni'
+description: Spiegare cosa significa la correzione alla sorgente e dimostrare il processo di revisione e applicazione per un’opportunità supportata.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '132'
+source-wordcount: '131'
 ht-degree: 2%
 ---
-# Aggiornamento dei contenuti: quando e perché aggiornare le pagine
+# Correzione automatica in Source: rivedi e applica le ottimizzazioni
 
 [!BADGE In arrivo]{type=Informative tooltip="Questa lezione arriverà presto. Controlla la disponibilità di aggiornamenti."}
 
@@ -24,8 +24,8 @@ Questa lezione illustra l’opportunità, illustra il flusso di lavoro supportat
 
 ## Argomenti trattati
 
-* Scopri cosa rende i contenuti obsoleti e come ASO ti aiuta a identificare le pagine che potrebbero richiedere attenzione.
+* Spiegare cosa significa la correzione alla sorgente e dimostrare il processo di revisione e applicazione per un’opportunità supportata.
 
-![Video in arrivo: Aggiornamento dei contenuti: quando e perché aggiornare le pagine](../assets/coming-soon.png)
+![Video in arrivo: Correzione automatica in Source: rivedi e applica le tue ottimizzazioni](../assets/coming-soon.png)
 
 Per istruzioni e requisiti dettagliati, consulta la [documentazione di Sites Optimizer](../../documentation/overview.md).

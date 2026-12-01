@@ -1,17 +1,17 @@
 ---
-title: Miglioramento del testo alternativo dell'immagine
-description: Scopri lo scopo del testo alternativo e come rivedere i suggerimenti per descrizioni di immagini più utili.
+title: 'Testo alt. immagine: Revisione e miglioramento delle descrizioni'
+description: Spiega lo scopo del testo alternativo e illustra come rivedere i suggerimenti per descrizioni di immagini più utili.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '117'
+source-wordcount: '131'
 ht-degree: 2%
 ---
-# Miglioramento del testo alternativo dell&#39;immagine
+# Testo alt. immagine: Revisione e miglioramento delle descrizioni
 
 [!BADGE In arrivo]{type=Informative tooltip="Questa lezione arriverà presto. Controlla la disponibilità di aggiornamenti."}
 
@@ -24,8 +24,8 @@ Questa lezione illustra l’opportunità, illustra il flusso di lavoro supportat
 
 ## Argomenti trattati
 
-* Scopri lo scopo del testo alternativo e come rivedere i suggerimenti per descrizioni di immagini più utili.
+* Spiega lo scopo del testo alternativo e illustra come rivedere i suggerimenti per descrizioni di immagini più utili.
 
-![Video in arrivo: miglioramento del testo alternativo per l&#39;immagine](../assets/coming-soon.png)
+![Video in arrivo: Testo alternativo immagine: controlla e migliora le tue descrizioni](../assets/coming-soon.png)
 
 Per istruzioni e requisiti dettagliati, consulta la [documentazione di Sites Optimizer](../../documentation/overview.md).

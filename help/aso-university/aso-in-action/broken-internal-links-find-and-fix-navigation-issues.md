@@ -1,17 +1,17 @@
 ---
-title: Ricerca e correzione di collegamenti interni interrotti
-description: Scopri in che modo i collegamenti interni interrotti influiscono sulla navigazione e come rivederli e gestirli in ASO.
+title: 'Collegamenti interni interrotti: trova e risolvi i problemi di navigazione'
+description: Spiegare in che modo i collegamenti interni interrotti influiscono sulla navigazione e dimostrare come rivederli e gestirli in Adobe Sites Optimizer.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '123'
+source-wordcount: '135'
 ht-degree: 2%
 ---
-# Ricerca e correzione di collegamenti interni interrotti
+# Collegamenti interni interrotti: trova e risolvi i problemi di navigazione
 
 [!BADGE In arrivo]{type=Informative tooltip="Questa lezione arriverà presto. Controlla la disponibilità di aggiornamenti."}
 
@@ -24,8 +24,8 @@ Questa lezione illustra l’opportunità, illustra il flusso di lavoro supportat
 
 ## Argomenti trattati
 
-* Scopri in che modo i collegamenti interni interrotti influiscono sulla navigazione e come rivederli e gestirli in ASO.
+* Spiegare in che modo i collegamenti interni interrotti influiscono sulla navigazione e dimostrare come rivederli e gestirli in Adobe Sites Optimizer.
 
-![Video in arrivo: ricerca e correzione di collegamenti interni interrotti](../assets/coming-soon.png)
+![Video in arrivo: collegamenti interni interrotti: trova e risolvi problemi di navigazione](../assets/coming-soon.png)
 
 Per istruzioni e requisiti dettagliati, consulta la [documentazione di Sites Optimizer](../../documentation/overview.md).

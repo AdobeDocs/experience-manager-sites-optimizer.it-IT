@@ -1,17 +1,17 @@
 ---
-title: Che cos’è un agente di intelligenza artificiale personale?
-description: Scopri cosa sono gli agenti di intelligenza artificiale personali, come differiscono dai chatbot e come possono aiutare le persone a completare le attività.
+title: Che cos’è un agente di IA personale?
+description: Spiega cosa sono gli agenti di intelligenza artificiale personali, come si differenziano dai chatbot e come possono aiutare le persone a completare le attività.
 role: Admin, Leader, User
 level: Beginner
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
 source-wordcount: '117'
 ht-degree: 2%
 ---
-# Che cos’è un agente di intelligenza artificiale personale?
+# Che cos’è un agente di IA personale?
 
 [!BADGE In arrivo]{type=Informative tooltip="Questa lezione arriverà presto. Controlla la disponibilità di aggiornamenti."}
 
@@ -24,8 +24,8 @@ Questa lezione illustra un concetto con esempi pratici e visualizzazioni. Sarà 
 
 ## Argomenti trattati
 
-* Scopri cosa sono gli agenti di intelligenza artificiale personali, come differiscono dai chatbot e come possono aiutare le persone a completare le attività.
+* Spiega cosa sono gli agenti di intelligenza artificiale personali, come si differenziano dai chatbot e come possono aiutare le persone a completare le attività.
 
-![Video in arrivo: Cos&#39;è un agente di IA personale?](../assets/coming-soon.png)
+![Video in arrivo: cos&#39;è un agente di IA personale?](../assets/coming-soon.png)
 
 Per istruzioni e requisiti dettagliati, consulta la [documentazione di Sites Optimizer](../../documentation/overview.md).
