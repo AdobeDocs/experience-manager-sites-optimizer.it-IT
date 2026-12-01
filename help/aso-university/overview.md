@@ -1,9 +1,9 @@
 ---
 title: Adobe Sites Optimizer University
 description: Scopri le funzioni di ottimizzazione del sito web e le nozioni di base sulla SEO (Search Engine Optimization) e come sfruttare le opportunità offerte da Adobe Experience Manager Sites Optimizer, con Sites Optimizer University.
-source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
+source-git-commit: 8423651f28742ea9a9e0d70901e7c47d50a1acc2
 workflow-type: tm+mt
-source-wordcount: '391'
+source-wordcount: '379'
 ht-degree: 3%
 ---
 
@@ -25,7 +25,7 @@ Esplora gli sviluppi nelle funzionalità di ricerca e intelligenza artificiale e
 
 Che cos’è un agente di IA personale?
 
-**Disponibile a breve.** Spiega cosa sono gli agenti di intelligenza artificiale personali, come si differenziano dai chatbot e come possono aiutare le persone a completare le attività.
+Spiega cosa sono gli agenti di intelligenza artificiale personali, come si differenziano dai chatbot e come possono aiutare le persone a completare le attività.
 
 [In arrivo](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
@@ -41,7 +41,7 @@ Scopri cosa significano le opportunità di Adobe Sites Optimizer, perché sono i
 
 Correzione automatica in Source: rivedi e applica le ottimizzazioni
 
-**Disponibile a breve.** Spiegare cosa significa la correzione alla sorgente e dimostrare il processo di revisione e applicazione per un’opportunità supportata.
+Spiegare cosa significa la correzione alla sorgente e dimostrare il processo di revisione e applicazione per un’opportunità supportata.
 
 [In arrivo](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
 :::
@@ -50,7 +50,7 @@ Correzione automatica in Source: rivedi e applica le ottimizzazioni
 
 Collegamenti interni interrotti: trova e risolvi i problemi di navigazione
 
-**Disponibile a breve.** Spiegare in che modo i collegamenti interni interrotti influiscono sulla navigazione e dimostrare come rivederli e gestirli in Adobe Sites Optimizer.
+Spiegare in che modo i collegamenti interni interrotti influiscono sulla navigazione e dimostrare come rivederli e gestirli in Adobe Sites Optimizer.
 
 [In arrivo](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)
 :::
@@ -59,7 +59,7 @@ Collegamenti interni interrotti: trova e risolvi i problemi di navigazione
 
 Backlink interrotti: connessioni perse per revisione e indirizzo
 
-**Disponibile a breve.** Spiega i backlink interrotti, perché sono importanti e come rivedere le azioni consigliate da Adobe Sites Optimizer.
+Spiega i backlink interrotti, perché sono importanti e come rivedere le azioni consigliate da Adobe Sites Optimizer.
 
 [In arrivo](aso-in-action/broken-backlinks-review-and-address-lost-connections.md)
 :::
@@ -68,7 +68,7 @@ Backlink interrotti: connessioni perse per revisione e indirizzo
 
 Testo alt. immagine: Revisione e miglioramento delle descrizioni
 
-**Disponibile a breve.** Spiega lo scopo del testo alternativo e illustra come rivedere i suggerimenti per descrizioni di immagini più utili.
+Spiega lo scopo del testo alternativo e illustra come rivedere i suggerimenti per descrizioni di immagini più utili.
 
 [In arrivo](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
 :::
@@ -86,7 +86,7 @@ Spiega il ruolo delle intestazioni H1 e dei metatag, quindi mostra come rivedere
 
 Aggiornamento dei contenuti: revisione e aggiornamento dei contenuti
 
-**Disponibile a breve.** Spiega cosa rende i contenuti obsoleti e come Adobe Sites Optimizer può aiutare i clienti a identificare le pagine che possono richiedere attenzione.
+Spiega cosa rende i contenuti obsoleti e come Adobe Sites Optimizer può aiutare i clienti a identificare le pagine che possono richiedere attenzione.
 
 [In arrivo](aso-in-action/content-freshness-review-and-refresh-your-content.md)
 :::
