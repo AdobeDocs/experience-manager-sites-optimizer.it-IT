@@ -124,7 +124,7 @@ Intestazioni, titoli e descrizioni chiari possono rendere il soggetto di una pag
 
 ### Documentazione correlata
 
-- [Introduzione ad Adobe Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-- [Opportunità di metadati non validi o mancanti](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+- [Introduzione ad Adobe Sites Optimizer](https://experienceleague.adobe.com/it/docs/experience-manager-sites-optimizer/content/documentation/basics)
+- [Opportunità di metadati non validi o mancanti](https://experienceleague.adobe.com/it/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 - [Generazione dei collegamenti dei titoli in Google](https://developers.google.com/search/docs/appearance/title-link)
 - [Generazione dei frammenti di ricerca in Google](https://developers.google.com/search/docs/appearance/snippet)
