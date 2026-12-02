@@ -5,9 +5,9 @@ badgePreflightSEO: label="Verifica preliminare - SEO" type="Caution" url="../seo
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1043'
+source-wordcount: '1406'
 ht-degree: 0%
 ---
 # Verifica preliminare - Audit dei collegamenti interni
@@ -30,6 +30,17 @@ L’audit segnala un’opportunità per ogni collegamento interno che presenta u
 
 Un collegamento che si risolve correttamente non viene contrassegnato, anche quando sono presenti più reindirizzamenti durante il percorso. Non è nemmeno un collegamento che reindirizza a un sito diverso, perché non è più un collegamento interno.
 
+## Collegamenti selezionati
+
+Un collegamento è interno quando il suo host è l’host della pagina che stai modificando. L’host è il nome di dominio più qualsiasi porta non standard. I collegamenti a qualsiasi altro host, incluso un sottodominio del sito, sono esterni. Il controllo di controllo [Collegamenti esterni](./external-links.md) li controlla.
+
+Quando modifichi una pagina in un&#39;istanza Autore, un collegamento con un URL completo al sito pubblicato, ad esempio `https://www.example.com/en/page.html`, ha un host diverso. Il controllo di audit dei collegamenti esterni lo controlla.
+
+Il controllo di audit ignora due tipi di collegamenti:
+
+* Collegamenti di navigazione del sito, a meno che non siano inclusi. Vedi [Includi collegamenti di navigazione del sito](#include-site-navigation-links).
+* Collegamenti che corrispondono a una voce in **URL da ignorare**. Vedi [Ignora URL specifici](#ignore-specific-urls).
+
 ## Controllo dei collegamenti
 
 Il controllo di audit controlla i collegamenti dalla sessione di authoring, in modo da visualizzarli nel modo in cui hai effettuato l’accesso. Una pagina che esiste solo nell’istanza di authoring viene risolta correttamente invece di apparire interrotta. Poiché il sito è in esecuzione e si è connessi, un errore come `Status 403` o `Status 500` indica un problema con la pagina collegata.
@@ -48,11 +59,11 @@ Un collegamento conta come navigazione se il collegamento stesso o qualsiasi ele
 
 Per includere i collegamenti di navigazione nella successiva esecuzione del controllo:
 
-1. Prima di avviare un controllo di audit o al termine di un&#39;esecuzione, apri **Impostazioni** (icona a forma di ingranaggio) nell&#39;intestazione Verifica preliminare. Se l&#39;icona ingranaggio non è visibile, apri **Altre azioni** (**...**) e selezionare **Impostazioni**.
-1. Selezionare **Mostra collegamenti di spostamento del sito**.
-1. Selezionare **Analizza pagina** per avviare un&#39;esecuzione oppure **Rianalizza** se i risultati sono già visualizzati.
+1. Prima di avviare un controllo di audit o al termine di un&#39;esecuzione, apri **Opzioni** (icona dei dispositivi di scorrimento) nell&#39;intestazione Verifica preliminare. Se l&#39;icona dei cursori non è visibile, apri **Altre azioni** (**...**) e seleziona **Opzioni**.
+1. Select **Mostra collegamenti di spostamento del sito**.
+1. Select **Analizza pagina** per avviare un&#39;esecuzione oppure **Rianalizza** se i risultati sono già visualizzati.
 
-![Il menu Impostazioni verifica preliminare con l&#39;opzione Mostra collegamenti di navigazione del sito](./assets/internal-links/settings-menu.png){align="center"}
+![Il menu Opzioni verifica preliminare con l&#39;opzione Mostra collegamenti di navigazione del sito](./assets/internal-links/options-menu.png){align="center"}
 
 **Mostra collegamenti di spostamento del sito** controlla i collegamenti ai controlli di controllo, non solo i risultati visualizzati.
 
@@ -61,6 +72,23 @@ La modifica dell’impostazione non avvia un controllo di audit né modifica i r
 Verifica preliminare salva l&#39;impostazione nel browser e la mantiene dopo la disconnessione. Le schede sullo stesso sito condividono l’impostazione. Per ignorare nuovamente i collegamenti di spostamento, deselezionare **Mostra collegamenti di spostamento del sito** prima della successiva esecuzione.
 
 L’impostazione non è disponibile durante l’esecuzione dei controlli di audit.
+
+## Ignora URL specifici
+
+Alcuni collegamenti funzionano, ma il controllo di audit li segnala comunque. Ad esempio, un collegamento con un frammento gestito da JavaScript, ad esempio un percorso in un&#39;app a pagina singola, può essere segnalato come **frammento mancante**. Per interrompere la segnalazione di questi collegamenti, aggiungili a **URL da ignorare** nelle [impostazioni di verifica preliminare](../../audit-settings.md#internal-links-urls-to-ignore). Il controllo di audit non verifica, conteggia o segnala un collegamento che corrisponde a una voce.
+
+Puoi impostare **URL da ignorare** per un sito o per l&#39;intera organizzazione se disponi dell&#39;autorizzazione. In breve:
+
+* Immetti il percorso a cui è collegata la pagina. Su un sito AEM, questo è il percorso del contenuto, ad esempio `/content/site/en/page.html`. In un sito Universal Editor con Edge Delivery Services, corrisponde al percorso del sito, ad esempio `/en/page`.
+* La corrispondenza è esatta e sensibile a maiuscole e minuscole. I caratteri jolly non sono supportati.
+* La stringa di query e la barra finale vengono ignorate.
+* Una voce senza un frammento ignora ogni collegamento a tale pagina. Una voce con un frammento, ad esempio `/page#pricing`, ignora solo i collegamenti con quel frammento.
+
+Il controllo di audit dei collegamenti interni controlla solo i collegamenti all’host della pagina che stai modificando. Per interrompere il controllo dei collegamenti a un altro sito, aggiungi il dominio a **Domini per ignorare** per il controllo [Collegamenti esterni](./external-links.md).
+
+Per tutte le regole, vedi [Collegamenti interni: URL da ignorare](../../audit-settings.md#internal-links-urls-to-ignore). Le impostazioni vengono applicate alla successiva esecuzione della verifica preliminare.
+
+Per aprire queste impostazioni da Verifica preliminare, selezionare **Impostazioni collegamenti interni** (icona ingranaggio) alla fine del titolo del controllo nella pagina dei dettagli. Si aprono in una nuova scheda del browser.
 
 ## Filtrare i risultati
 
@@ -74,9 +102,9 @@ Nella pagina dei dettagli, utilizza il filtro accanto all&#39;intestazione **Ist
 
 Un collegamento `http://` non sicuro la cui versione `https://` è interrotta ha due opportunità sulla stessa scheda. **Interrotto** mostra solo l&#39;opportunità di collegamento interrotto e **Verifica necessaria** mostra solo l&#39;opportunità di collegamento non sicuro. Per ulteriori informazioni, vedere [Istanze filtro](../../audit-results.md#filter-instances).
 
-## Limitazioni note
+## Dove viene eseguito il controllo di audit
 
-Il controllo di audit viene eseguito nell’Editor pagina di AEM Sites, in Adobe Managed Services (AMS) e nell’authoring basato su documenti tramite Sidekick. Attualmente non è disponibile nell’Editor universale.
+Il controllo di audit viene eseguito nell’Editor pagina di AEM Sites, nell’Editor universale, in Adobe Managed Services (AMS) e nell’authoring basato su documenti tramite Sidekick.
 
 ## Come risolvere
 

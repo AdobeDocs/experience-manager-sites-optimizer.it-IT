@@ -5,9 +5,9 @@ badgePreflightSEO: label="Verifica preliminare - SEO" type="Caution" url="../seo
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1117'
+source-wordcount: '1256'
 ht-degree: 0%
 ---
 # Verifica preliminare - Audit dei collegamenti esterni
@@ -48,11 +48,19 @@ Un collegamento può essere sia non sicuro che interrotto, oppure non sicuro e n
 
 ## Collegamenti selezionati
 
-Ogni collegamento esterno sulla pagina viene controllato. Un collegamento esterno è qualsiasi collegamento il cui host è diverso dalla pagina che si sta modificando. L&#39;host è il nome di dominio più qualsiasi porta non standard, ad esempio `:8443`. I sottodomini vengono conteggiati come host diversi, pertanto `blog.example.com` e `example.com` sono entrambi esterni a `www.example.com`. I collegamenti allo stesso host, inclusi `http://` collegamenti al tuo sito, sono invece coperti dal controllo di [Collegamenti interni](./internal-links.md). I collegamenti nella navigazione del sito sono sempre inclusi, perché l&#39;impostazione **Mostra collegamenti di navigazione del sito** si applica solo al controllo dei collegamenti interni. Collegamenti come `mailto:`, `tel:` e `javascript:` vengono ignorati.
+Ogni collegamento esterno sulla pagina viene controllato, tranne i collegamenti a un dominio in [Domini da ignorare](#ignore-specific-domains). Un collegamento esterno è qualsiasi collegamento il cui host è diverso dalla pagina che si sta modificando. L&#39;host è il nome di dominio più qualsiasi porta non standard, ad esempio `:8443`. I sottodomini vengono conteggiati come host diversi, pertanto `blog.example.com` e `example.com` sono entrambi esterni a `www.example.com`. I collegamenti allo stesso host, inclusi `http://` collegamenti al tuo sito, sono invece coperti dal controllo di [Collegamenti interni](./internal-links.md). I collegamenti nella navigazione del sito sono sempre inclusi, perché l&#39;impostazione **Mostra collegamenti di navigazione del sito** si applica solo al controllo dei collegamenti interni. Collegamenti come `mailto:`, `tel:` e `javascript:` vengono ignorati.
 
 Ogni collegamento viene segnalato una volta, anche se appare più volte sulla pagina o con ancoraggi diversi, ad esempio `#pricing` e `#features`. L’opportunità evidenzia la prima posizione in cui viene visualizzato il collegamento.
 
 I collegamenti che AEM Link Checker ha già contrassegnato come non validi vengono inclusi nel controllo di audit, anche se l’editor rimuove il collegamento cliccabile dalla pagina. Vengono ricontrollate anziché considerate attendibili, pertanto non viene segnalato un collegamento che da allora ha iniziato a funzionare.
+
+## Ignora domini specifici
+
+Per interrompere la verifica dei collegamenti a un dominio, aggiungere il dominio a **Domini da ignorare** nelle [Impostazioni di verifica preliminare](../../audit-settings.md#external-links-domains-to-ignore). I collegamenti a un dominio ignorato e ai relativi sottodomini non vengono verificati e non vengono segnalati. Ad esempio, `example.com` ignora anche `www.example.com` e `blog.example.com`.
+
+Puoi impostare **Domini in modo da ignorare** per un sito o per l&#39;intera organizzazione se disponi delle autorizzazioni necessarie. Immettere solo un nome di dominio, ad esempio `example.com`, senza `https://`, un percorso, una porta, spazi o caratteri jolly. Immettere un nome di dominio internazionalizzato nel relativo formato `xn--` (codice punycode). Ogni elenco può avere fino a 200 domini. Le impostazioni vengono applicate alla successiva esecuzione della verifica preliminare.
+
+Per aprire queste impostazioni da Verifica preliminare, selezionare **Impostazioni collegamenti esterni** (icona ingranaggio) alla fine del titolo del controllo nella pagina dei dettagli. Si aprono in una nuova scheda del browser.
 
 ## Filtrare i risultati
 
@@ -70,7 +78,7 @@ Se un collegamento include più di un’opportunità, ad esempio un collegamento
 
 * **Indirizzi privati:** i collegamenti a indirizzi di rete privati o interni, ad esempio un sito Intranet, non vengono controllati e non vengono segnalati.
 * **Limiti di tempo:** ogni collegamento ha un proprio limite di tempo, pertanto un sito lento non impedisce la verifica di altri collegamenti. Ogni collegamento sulla pagina ottiene un risultato. Un collegamento che non risponde in tempo, anche dopo un nuovo tentativo, viene segnalato come **Collegamento non verificato** anziché interrotto.
-* **Domini esclusi:** la configurazione del sito può escludere dalla verifica domini specifici. I collegamenti a un dominio escluso o a uno dei suoi sottodomini non vengono controllati e non vengono segnalati.
+* **I domini esclusi:** i collegamenti a un dominio in **Domini da ignorare** o a uno qualsiasi dei relativi sottodomini non sono controllati e non vengono segnalati. Vedere [Ignora domini specifici](#ignore-specific-domains).
 * **Vista lato server:** Verifica preliminare controlla i collegamenti esterni dai server di Adobe anziché dal browser. Un sito che si comporta in modo diverso in base alla posizione, all’accesso o al rilevamento di bot può restituire un risultato diverso da quello visualizzato nel browser. Tali collegamenti vengono in genere segnalati come **Collegamento non verificato** anziché interrotto.
 
 ## Come risolvere

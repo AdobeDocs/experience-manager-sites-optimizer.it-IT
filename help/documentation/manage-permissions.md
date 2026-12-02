@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 99cab67b45300bb89cec79e714761e67e19bc2dc
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1708'
+source-wordcount: '1713'
 ht-degree: 1%
 ---
 # Gestire le autorizzazioni utente
@@ -71,7 +71,7 @@ Ogni funzionalità controlla un tipo di azione. Sono indipendenti: ad esempio, �
 | Visualizzazione | Visualizzare i dati del sito, ovvero opportunità, suggerimenti, correzioni, rapporti e configurazioni, senza apportare alcuna modifica. | Qualsiasi cambiamento. |
 | Modifica | Creare e modificare opportunità e suggerimenti (cosa dovrebbe cambiare). | Pubblicazione delle modifiche, modifica delle impostazioni o gestione degli utenti. |
 | Distribuzione | Pubblicare le correzioni sul sito in tempo reale e riportarle indietro. | Gestione degli utenti. |
-| Configurare | Modificare le impostazioni e le connessioni del sito. | Pubblicazione delle correzioni o gestione degli utenti. |
+| Configurare | Modificare le impostazioni e le connessioni del sito, incluse le [impostazioni di verifica preliminare](./preflight/audit-settings.md). | Pubblicazione delle correzioni o gestione degli utenti. |
 | Gestisci utenti | Concedere o revocare l&#39;accesso al sito ad altri membri. | Gestione di un sito a cui la persona non ha già accesso. |
 
 >[!NOTE]
@@ -110,7 +110,7 @@ Un membro è una persona o un gruppo di utenti.
 
 1. Apri la scheda **Autorizzazioni** (l&#39;icona del lucchetto nella navigazione a sinistra) e seleziona il sito.
 1. Fare clic su **Aggiungi membri**.
-1. In **Persone e gruppi**, cercare le persone per nome o e-mail oppure i gruppi di utenti per nome. Seleziona una o più persone o gruppi. I gruppi sono contrassegnati con l&#39;etichetta **Gruppo**.
+1. In **Persone e gruppi**, cercare le persone per nome o e-mail oppure i gruppi di utenti per nome. Select uno o più utenti o gruppi. I gruppi sono contrassegnati con l&#39;etichetta **Gruppo**.
 1. Scegli i **tipi di opportunità** a cui si applica l&#39;accesso (o **Tutti**), quindi seleziona le funzionalità da concedere.
 1. Fai clic su **Aggiungi**.
 
