@@ -8,10 +8,10 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: c372679073253df686a77daccb6cb548622181f5
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '749'
-ht-degree: 100%
+source-wordcount: '796'
+ht-degree: 94%
 ---
 # Impostazioni di Sites Optimizer
 
@@ -153,4 +153,8 @@ Fai clic su **Convalida connessione** per confermare l’accesso, quindi fai cli
 4. Deseleziona **Notifica alle persone** e fai clic su **Condividi**.
 
 Al termine della condivisione, fai clic su **Convalida connessione** nella finestra di dialogo, quindi fai clic su **Salva**.
+
+## Impostazioni verifica preliminare
+
+La scheda **Impostazioni verifica preliminare** apre le impostazioni per i controlli di verifica preliminare, ad esempio i collegamenti da ignorare. Select **Gestisci le impostazioni** per aprirle. Puoi modificare le impostazioni per un sito o per l’intera organizzazione, se disponi dell’autorizzazione necessaria. Per ulteriori informazioni, vedere [Impostazioni di verifica preliminare](./preflight/audit-settings.md).
 

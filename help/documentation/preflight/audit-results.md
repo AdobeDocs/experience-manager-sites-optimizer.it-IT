@@ -4,10 +4,10 @@ description: Scopri come interpretare i risultati dell’audit della verifica pr
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: b17260f7dbb82fd26120fd90c1d21a22d33949b1
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1703'
-ht-degree: 0%
+source-wordcount: '1849'
+ht-degree: 1%
 ---
 
 # Risultati dell’audit della verifica preliminare
@@ -18,11 +18,15 @@ Al termine dei controlli, Verifica preliminare visualizza i risultati nel dashbo
 
 La barra degli strumenti nella parte superiore del dashboard dei risultati fornisce le azioni per l’esecuzione corrente:
 
-* **Rianalizza** - Avvia una nuova esecuzione di controllo nella pagina corrente. La funzione Rianalizza elimina sempre i risultati visualizzati ed esegue di nuovo ogni controllo di audit, quindi utilizzala ogni volta che desideri ottenere nuovi risultati, ad esempio dopo aver modificato la pagina. Seleziona **Rianalizza** nella barra degli strumenti.
+* **Rianalizza** - Avvia una nuova esecuzione di controllo nella pagina corrente. La funzione Rianalizza elimina sempre i risultati visualizzati ed esegue di nuovo ogni controllo di audit, quindi utilizzala ogni volta che desideri ottenere nuovi risultati, ad esempio dopo aver modificato la pagina. Select **Rianalizza** nella barra degli strumenti.
 * **Esporta** - Scarica l&#39;esecuzione corrente come file **CSV** (compatibile con fogli di calcolo) o **PDF** (formato documento). A seconda dell&#39;ambiente, seleziona **Esporta** dalla barra degli strumenti o da **Altre azioni** (**...**) menu.
-* **Impostazioni** - Utilizzare **Mostra collegamenti di spostamento al sito** per includere i collegamenti di spostamento al sito (attualmente solo collegamenti interni). Seleziona l&#39;icona ingranaggio o apri **Altre azioni** (**...**) e selezionare **Impostazioni**. Le impostazioni sono disponibili prima o dopo il completamento di un’esecuzione, ma non durante l’esecuzione dei controlli di audit o nell’editor universale. Vedi [Includi collegamenti di navigazione del sito](./opportunities/seo/internal-links.md#include-site-navigation-links).
+* **Opzioni** - Utilizzare **Mostra collegamenti di spostamento al sito** per includere i collegamenti di spostamento al sito (attualmente solo collegamenti interni). Select **Opzioni** (icona dei cursori) oppure apri **Altre azioni** (**...**) e seleziona **Opzioni**. Le opzioni sono disponibili prima o dopo il completamento di un’esecuzione, ma non durante l’esecuzione dei controlli di audit. Vedi [Includi collegamenti di navigazione del sito](./opportunities/seo/internal-links.md#include-site-navigation-links).
+* **Impostazioni** - Apri le [impostazioni di verifica preliminare](./audit-settings.md) del sito, ad esempio i collegamenti da ignorare, in AEM Sites Optimizer in una nuova scheda del browser. A differenza di **Opzioni**, queste impostazioni si applicano a tutti coloro che eseguono Verifica preliminare sul sito. Select **Settings** (icona ingranaggio) o apri **Altre azioni** (**...**) e selezionare **Impostazioni**.
+* **Guida** - Apri la documentazione della verifica preliminare in una nuova scheda del browser. **Guida** di Select (icona del punto interrogativo) oppure apri **Altre azioni** (**...**) e selezionare **Guida**. Durante l’esecuzione dei controlli è disponibile anche la guida.
 
-Se modifichi un&#39;impostazione dopo un&#39;esecuzione, un punto su **Rianalizza** e l&#39;etichetta **Rianalizza per applicare nuove impostazioni** indicano che i risultati visualizzati hanno utilizzato un&#39;impostazione diversa. Selezionare **Rianalizza** per applicare l&#39;impostazione salvata a una nuova esecuzione.
+![Il menu Altre azioni nell&#39;intestazione Verifica preliminare, con Esporta, Opzioni, Impostazioni e Guida](./assets/audit-results/more-actions-menu.png){align="center"}
+
+Se modifichi un&#39;impostazione dopo un&#39;esecuzione, un punto su **Rianalizza** e l&#39;etichetta **Rianalizza per applicare nuove impostazioni** indicano che i risultati visualizzati hanno utilizzato un&#39;impostazione diversa. Select **Rianalizza** per applicare l&#39;impostazione salvata a una nuova esecuzione.
 
 Quando esegui l’esportazione, puoi anche scegliere cosa includere:
 
@@ -33,7 +37,7 @@ Gli audit che non hanno potuto essere completati sono sempre inclusi, qualunque 
 
 >[!NOTE]
 >
->Le esportazioni PDF vengono sempre generate in inglese, indipendentemente dalla lingua dell’interfaccia. Le esportazioni CSV seguono il più possibile la lingua dell’interfaccia.
+>Le esportazioni CSV e PDF utilizzano la lingua dell’interfaccia. Il testo della pagina, ad esempio il testo dell’elemento e gli URL, non viene tradotto. Alcuni dettagli dell’audit sono disponibili solo in inglese.
 
 ## Misuratore dei risultati
 
@@ -49,11 +53,11 @@ Mentre i controlli di audit sono ancora in esecuzione, il dashboard mostra **Ana
 
 Verifica preliminare raggruppa i controlli di audit correlati in categorie, ad esempio **SEO** e **Accessibilità**. Ogni categoria viene visualizzata come una scheda che mostra il numero di opportunità trovate o indica che tutti i controlli di audit sono stati superati senza opportunità.
 
-Espandi una categoria per visualizzare i singoli controlli di audit. Ogni audit mostra se ha superato o trovato le opportunità, una breve descrizione e un conteggio delle opportunità trovate. Seleziona un controllo di audit che ha trovato opportunità per aprire la relativa pagina di dettagli.
+Espandi una categoria per visualizzare i singoli controlli di audit. Ogni audit mostra se ha superato o trovato le opportunità, una breve descrizione e un conteggio delle opportunità trovate. Select: un controllo di audit ha rilevato opportunità per aprire la pagina dei dettagli.
 
 Una categoria può mostrare i risultati mentre alcuni dei suoi controlli di audit sono ancora in esecuzione. Il relativo stato indica, ad esempio, **3/3 controlli di audit sono stati superati finora**. Questo conteggio include solo i controlli di audit che hanno restituito risultati, quindi può cambiare all’arrivo di più risultati. Espandi la categoria per vedere quali controlli di audit sono ancora in esecuzione. Una categoria senza opportunità mostra il relativo segno di spunta solo al termine del lavoro in sospeso.
 
-### Audit non completati
+### Audit che non è stato possibile completare
 
 A volte non è possibile completare un controllo di audit per una pagina, ad esempio perché il controllo non è riuscito a valutare la pagina o ha riscontrato un errore. La verifica preliminare non mostra un controllo di audit passato. Invece:
 
@@ -68,11 +72,13 @@ Per l&#39;elenco completo delle categorie di controllo e dei controlli di audit 
 
 La pagina dei dettagli mostra le opportunità trovate dal controllo di audit selezionato. Quando lo stesso problema si verifica in più posizioni, ogni occorrenza viene definita istanza. Utilizza il Navigator (**Istanza precedente** e **Istanza successiva**) per esaminarle; mostra la tua posizione, ad esempio *1 di 5 istanze trovate*. Per tornare al dashboard dei risultati, seleziona la freccia indietro accanto al titolo del controllo di audit; il dashboard viene riaperto con la categoria del controllo di audit espansa.
 
+Nelle pagine di dettaglio **Collegamenti interni** e **Collegamenti esterni**, un&#39;icona a forma di ingranaggio alla fine del titolo del controllo di audit apre le [impostazioni](./audit-settings.md) del controllo di audit in AEM Sites Optimizer, in una nuova scheda del browser. La descrizione comando indica il nome del controllo di audit, ad esempio **Impostazioni collegamenti interni**.
+
 Per i controlli che identificano un URL specifico nella pagina, la sezione **Element** viene visualizzata nella parte superiore della scheda per introdurre l&#39;elemento e il resto dell&#39;opportunità viene visualizzato sotto di essa nella sezione corrispondente.
 
 Se più di un&#39;opportunità influisce sullo stesso elemento, ad esempio diversi problemi con lo stesso collegamento, la verifica preliminare le mostra su una scheda, ciascuna nella propria sezione con il relativo numero di istanza, ad esempio **Istanza 3**. Il navigatore visualizza quindi un intervallo invece di una singola posizione, ad esempio *3-5 di 12 istanze trovate*.
 
-![Pagina dei dettagli per il controllo dei collegamenti interni, che mostra il filtro dell&#39;istanza, un&#39;opportunità e la sezione URL corrente](./assets/audit-results/audit-detail.png){align="center"}
+![Pagina dei dettagli per il controllo dei collegamenti interni, che mostra l&#39;icona a forma di ingranaggio delle impostazioni dei collegamenti interni, il filtro dell&#39;istanza, un&#39;opportunità e la sezione URL corrente](./assets/audit-results/audit-detail.png){align="center"}
 
 Ogni opportunità include:
 
@@ -83,12 +89,12 @@ Ogni opportunità include:
   * **Elemento: Selettore** - Selettore CSS dell&#39;elemento, quando non è disponibile testo o immagine.
 
   Per copiare, passa il cursore del mouse sulla sezione o attivala. **Elemento: il testo** mostra **altre azioni** (**...**) menu con **Copia testo** e **Copia selettore**. **Elemento: Immagine** e **Elemento: Selettore** mostrano un&#39;icona di copia che copia il selettore CSS. Quando la copia viene eseguita correttamente, viene visualizzato un messaggio di conferma.
-* Per **Collegamenti interni** e **Canonical** opportunità, una sezione **URL corrente** che mostra l&#39;URL interessato. Seleziona **Copia URL** per copiarlo, oppure **Apri in una nuova scheda** per aprirlo.
+* Per **Collegamenti interni** e **Canonical** opportunità, una sezione **URL corrente** che mostra l&#39;URL interessato. Select **Copia URL** per copiarlo o **Apri in una nuova scheda** per aprirlo.
 * Una sezione **Suggestion** con una correzione consigliata. Quando il suggerimento è generato dall’intelligenza artificiale, viene contrassegnato come suggerimento generato dall’intelligenza artificiale e può includere una breve motivazione che spiega la correzione suggerita.
 
 ### Filtra istanze
 
-Alcuni controlli di audit forniscono un filtro che focalizza la pagina dei dettagli sulle istanze da rivedere. Quando un controllo di audit ne fornisce uno, accanto all&#39;intestazione **Istanze** viene visualizzata un&#39;icona di filtro. Seleziona l’icona, quindi scegli un’opzione. La pagina per ogni controllo di audit descrive le opzioni filtro.
+Alcuni controlli di audit forniscono un filtro che focalizza la pagina dei dettagli sulle istanze da rivedere. Quando un controllo di audit ne fornisce uno, accanto all&#39;intestazione **Istanze** viene visualizzata un&#39;icona di filtro. Select l’icona, quindi scegli un’opzione. La pagina per ogni controllo di audit descrive le opzioni filtro.
 
 Quando selezioni un’opzione diversa da quella predefinita, il suo nome viene visualizzato accanto all’icona del filtro e il navigatore scorre solo le istanze corrispondenti. Se nessuna corrispondenza corrisponde, la verifica preliminare mostra **Nessuna istanza corrispondente a questo filtro.** Quando una scheda mostra più di un’opportunità per lo stesso elemento, il filtro può nasconderne alcune.
 
@@ -101,8 +107,8 @@ Al termine dei controlli di audit, puoi individuare e comprendere rapidamente un
 La verifica preliminare evidenzia l’elemento interessato nel contesto, collegando il risultato nel pannello alla sua posizione nel contenuto. Nell&#39;editor universale, Verifica preliminare utilizza il profilo di selezione dell&#39;editor. In altri ambienti di authoring, l’evidenziazione utilizza anelli di struttura a contrasto per rimanere visibile sullo sfondo della pagina.
 
 1. Aprire il pannello Verifica preliminare nel contesto della pagina da controllare e selezionare **Analizza pagina** per eseguire i controlli di audit.
-1. Seleziona un controllo di audit dal dashboard dei risultati, quindi seleziona un’opportunità da rivedere.
-1. Seleziona **Evidenzia a pagina**. L’anteprima scorre automaticamente fino all’area rilevante ed evidenzia l’elemento corrispondente, in modo da poter identificare e ottimizzare facilmente l’opportunità nel contesto. Seleziona di nuovo **Evidenzia a pagina** per rimuovere l&#39;evidenziazione senza uscire dall&#39;opportunità.
+1. Select un controllo di audit dal dashboard dei risultati, quindi seleziona un’opportunità da rivedere.
+1. Select **Evidenzia a pagina**. L’anteprima scorre automaticamente fino all’area rilevante ed evidenzia l’elemento corrispondente, in modo da poter identificare e ottimizzare facilmente l’opportunità nel contesto. Select **Evidenzia a pagina** di nuovo per rimuovere l&#39;evidenziazione senza uscire dall&#39;opportunità.
 
 L’evidenziazione non è possibile per ogni opportunità: ad esempio, quando un’opportunità non è associata a un elemento specifico, l’elemento è nascosto o non è più presente nella pagina. In questi casi il pulsante **Evidenzia a pagina** è inattivo. Passare il puntatore del mouse su di esso per vedere il motivo.
 
