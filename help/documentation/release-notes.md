@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 13b7b57ec635aa7d353bb3efe5edab8e1ea53ae8
+source-git-commit: 62db8d01393546fd61d7e7307f7fa1d9a5fa07bf
 workflow-type: tm+mt
-source-wordcount: '5248'
+source-wordcount: '6220'
 ht-degree: 1%
 ---
 
@@ -19,7 +19,62 @@ In questa pagina sono documentati gli ultimi aggiornamenti, le nuove funzioni e 
 
 Le funzionalità contrassegnate **(Accesso anticipato)** sono disponibili su richiesta. Contattare il team del proprio account o il Customer Success Engineer per abilitarle per la propria organizzazione.
 
-## 16-18 novembre 2026 {#november-16-18-2026}
+## 30 novembre - 2 dicembre 2026 {#november-30-december-2-2026}
+
+### Nuove funzioni
+
+- **Anteprima report approfondimenti Sites Optimizer (accesso anticipato)** — Gli utenti di prova possono aprire un report dalla Home per esaminare ulteriori opportunità di ottimizzazione, classificate in base al valore annuale previsto, con indicatori di priorità chiari e riepiloghi di valore compatti.
+- **Aggiornamento contenuto**: confronta il contenuto originale con gli aggiornamenti suggeriti, modifica il testo sostitutivo e distribuisci gli aggiornamenti idonei dopo una verifica dell&#39;accesso alla modifica. Rivedi i suggerimenti ignorati e gli aggiornamenti distribuiti nelle schede dedicate.
+- **Tracciamento dell&#39;avanzamento dei problemi (accesso anticipato)** — Monitora i problemi rimanenti e risolti con l&#39;avanzamento generale e i raggruppamenti per categorie. I totali rimangono stabili quando si cambia tipo di opportunità.
+
+### Miglioramenti
+
+- **Accesso al profilo del sito**: il profilo del sito e la relativa architettura, il rendering lato client, l&#39;inserimento di contenuti e le visualizzazioni di risoluzione delle immagini sono ora disponibili per i siti AEM as a Cloud Service e Edge Delivery Services, con riserva delle autorizzazioni di accesso.
+- **Revisione della distribuzione Alt Text**: controlla le modifiche al contenuto specifiche pianificate per ogni correzione di testo alt selezionata prima della distribuzione, inclusi i campi interessati, le risorse e le modifiche di ereditarietà, se disponibili.
+- **ARIA Label Fix Organization (Early Access)** — Concentrati sulle etichette pronte per la correzione, individua i problemi che richiedono uno sviluppatore ed espandi le righe compatte per rivedere le correzioni di codice già confermate in tempo reale.
+- **Distribuzione di Call-to-action in AEM Multi-Site Manager (accesso anticipato)**: quando si distribuisce una correzione per un call to action mancante sopra la piega, scegliere la pagina di origine o la copia locale e rivedere le conseguenze dell&#39;ereditarietà e le autorizzazioni di destinazione.
+- **Disponibilità impostazioni verifica preliminare** - Nelle impostazioni ora vengono visualizzati solo i controlli di verifica preliminare abilitati per il sito selezionato. È quindi possibile concentrarsi sui controlli che verranno eseguiti.
+- **Richieste di accesso completo agenti personali** — Gli utenti di prova possono richiedere l&#39;accesso completo all&#39;ottimizzazione agenti personali anche dopo aver contattato le vendite per un&#39;altra funzionalità e vedere chi ha richiesto l&#39;accesso e quando.
+
+### Correzioni di bug
+
+- Personal Agent Traffic ora mantiene le misurazioni dai giorni di registro completi quando gli altri giorni sono incompleti, identifica i giorni esclusi e rende accessibili gli avvisi sui dati con un clic, un tocco o una tastiera.
+- Personal Agent Optimization ora nasconde il traffico quando non ha misurazioni o altre attività supportate da mostrare, mantenendo l’attenzione sulla preparazione.
+- La documentazione del Centro assistenza e i collegamenti alle note sulla versione ora si aprono nella lingua selezionata quando è supportata da Experience League.
+- Le etichette di stato dell’ambito di controllo ora vanno a capo invece di essere tagliate.
+
+## 23-29 novembre 2026 {#november-23-29-2026}
+
+### Nuove funzioni
+
+- **Controllo gratuito agente personale** - Gli utenti di prova possono esaminare i controlli del sito selezionati e il risultato dell&#39;attività di un agente personale, con indicatori chiari di ciò che l&#39;accesso completo sblocca. L’avanzamento e i risultati vengono aggiornati automaticamente durante l’esecuzione del controllo.
+
+### Miglioramenti
+
+- **Esplorazione report di accessibilità (accesso anticipato)** — Esplora tutte le pagine sottoposte a audit, esamina i risultati a livello di elemento, esporta i dettagli del problema e rivedi le spiegazioni delle modifiche nei report di accessibilità aggiornati. Le linee guida per i grafici di tendenza distinguono le modifiche nelle pagine sottoposte a audit dalle modifiche nei problemi relativi a pagine comparabili.
+- **Modifica attività agente personale (accesso anticipato)**: le istruzioni e le notifiche sulle modifiche in conflitto a livello di attività consentono di salvare le attività utilizzabili dal test di idoneità successivo.
+- **Dettagli della ricerca dell&#39;agente personale (accesso anticipato)** — I dettagli dell&#39;esecuzione di preparazione ora elencano le ricerche eseguite sul sito insieme alle ricerche Web, se disponibili.
+- **Guida delle patch del codice Core Web Vitals**: le patch del codice ora contengono un&#39;etichetta **Beta** con istruzioni per esaminarle con gli sviluppatori e testarle all&#39;esterno della produzione prima della distribuzione.
+- **Aree opportunità senza nuovi problemi** — I clienti a pagamento possono esaminare le aree opportunità senza nuove ottimizzazioni, invece di eliminarle dall&#39;elenco.
+- **Guida alle dimensioni dei ticket Jira**: prima di creare un ticket, verificare quando la descrizione supera il limite di Jira e se è necessario ridurre le descrizioni o selezionare un numero inferiore di problemi.
+- **Verifica preliminare ambito impostazioni**: controlla le impostazioni specifiche del sito insieme alle impostazioni dell&#39;organizzazione ereditate, modifica gli ambiti autorizzati nelle finestre di dialogo di modifica e identifica le aggiunte non salvate.
+
+### Correzioni di bug
+
+- **Contrassegna come distribuito** ora aggiorna i suggerimenti idonei che in precedenza rimanevano invariati dopo l&#39;azione e le correzioni completate manualmente vengono identificate correttamente nelle visualizzazioni e nelle esportazioni distribuite.
+- Ora la copertura dei controlli in Impostazioni viene caricata quando i risultati dei controlli di audit includono solo una data dell’ultima esecuzione e non elenca più i controlli di intestazione obsoleti.
+- Le descrizioni della copertura dei controlli ora chiariscono che i controlli di audit vengono eseguiti automaticamente su una pianificazione ricorrente e dipendono dalle origini dati collegate.
+- Personal Agent Optimization non richiede più di connettere i registri già connessi.
+- Il traffico dell’agente personale non conta più i reindirizzamenti come richieste di pagina riuscite, identifica 404 pagine di errore rilevate e chiarisce quali controlli del protocollo sono esclusi dai totali delle pagine.
+- Personal Agent Traffic ora spiega che le richieste di agenti non firmate possono portare a un numero inferiore di partecipanti invece di suggerire che tutte le visite sono mancanti.
+- Personal Agent Traffic conserva le ultime misurazioni complete disponibili quando i registri più recenti non sono stati letti, con date che ne chiariscono l’età.
+- I rapporti sull’accessibilità ora utilizzano l’ambito effettivo della pagina sottoposta ad audit ed evitano di mostrare una modifica percentuale quando i periodi di reporting non sono comparabili.
+- I collegamenti ai rapporti sull’accessibilità identificano chiaramente le correzioni di testo alternativo e contrasto dei colori e le annotazioni del grafico di tendenza non vengono più tagliate ai bordi del grafico.
+- Le opportunità di accessibilità ora indicano correttamente se i relativi problemi contribuiscono al rapporto sull’accessibilità.
+- Gli avvisi relativi alla distribuzione di testo alternativo non si sovrappongono più ai titoli o alle istruzioni per la ripetizione delle autorizzazioni.
+- Negli elenchi delle opportunità di prova non vengono più annunciati come funzionalità bloccate i controlli dei click-through obsoleti.
+
+## 16-22 novembre 2026 {#november-16-22-2026}
 
 ### Nuove funzioni
 
@@ -31,6 +86,8 @@ Le funzionalità contrassegnate **(Accesso anticipato)** sono disponibili su ric
 - **Tassi di conversione traffico a pagamento (accesso anticipato)** — Vedere i tassi di conversione Adobe Analytics per pagina nel rapporto Traffico a pagamento e la relativa esportazione CSV quando i dati di conversione sono disponibili per il periodo selezionato.
 - **Informazioni sulla versione di prova**: le schede delle metriche della versione di prova ora si adattano a schermi più piccoli e spiegano che l&#39;aggiornamento consente di ottenere ulteriori informazioni sull&#39;accessibilità e sullo stato del sito.
 - **Connessione Jira Cloud** — Le impostazioni ora identificano esplicitamente Jira Cloud nella scheda e nell&#39;azione di connessione, chiarendo quale servizio Jira è possibile connettere.
+- **Distribuzione delle etichette ARIA**: distribuire le correzioni delle etichette ARIA idonee e verificate ad AEM Author dall&#39;opportunità di accessibilità anziché applicare manualmente ogni etichetta.
+- **Dettagli attività traffico agente personale (accesso anticipato)**: rivedi le attività in un elenco con gli agenti di paging visitati e gli errori riscontrati, insieme a percorsi di pagina più chiari e dati della pagina superiore da registri traffico completi, quando disponibili.
 
 ### Correzioni di bug
 
@@ -40,6 +97,11 @@ Le funzionalità contrassegnate **(Accesso anticipato)** sono disponibili su ric
 - Le correzioni del codice di accessibilità confermate vengono ora visualizzate **Live** invece di **Patch ready** e non ti viene più richiesto di confermare la distribuzione.
 - Testo alt **Dettagli** non mostra più i controlli di selezione o di azione collettiva quando non sono disponibili né correzioni automatiche né la creazione di ticket Jira.
 - I riquadri del conteggio del profilo del sito non includono più la parola inglese &quot;of&quot; quando viene selezionata un’altra lingua.
+- **Le ultime date scansionate** ora vengono visualizzate correttamente in tutte le lingue in Core Web Vitals, nel report sull&#39;accessibilità del desktop e in Analisi del traffico a pagamento.
+- Le etichette dei problemi relativi ai metadati nella revisione dell’implementazione di AEM Multi-Site Manager ora utilizzano la lingua selezionata e vanno a capo senza sovrapporsi alle informazioni adiacenti.
+- La distribuzione dei collegamenti interrotti ora spiega in modo coerente i requisiti di aggiornamento o blocca la distribuzione quando la configurazione del sito è incompleta.
+- I pulsanti **Distribuisci** disattivati nelle tabelle delle opportunità di valutazione spiegano ora perché la distribuzione non è disponibile.
+- I filtri Testo alt ora distinguono il testo alt mancante dal testo alt vuoto, mentre i messaggi a stato vuoto descrivono correttamente la scheda selezionata.
 
 ## 9-15 novembre 2026 {#november-9-15-2026}
 
@@ -159,7 +221,7 @@ Le funzionalità contrassegnate **(Accesso anticipato)** sono disponibili su ric
 
 ### Miglioramenti
 
-- **Ticket Jira in blocco per l&#39;accessibilità (accesso anticipato)** — Selezionare più problemi di accessibilità, contrasto colore e accessibilità modulo e creare un ticket Jira con un titolo raggruppato e un singolo allegato di correzione del codice combinato.
+- **Biglietti Jira in blocco per l&#39;accessibilità (accesso anticipato)** — Problemi di accessibilità multipla, contrasto dei colori e accessibilità dei moduli di Select e creazione di un ticket Jira con un titolo raggruppato e un singolo allegato di correzione del codice combinato.
 - **Metriche di Monitoraggio integrità sito** - Monitoraggio integrità sito non utilizza più la metrica CTR (tasso di click-through) ritirata nella logica di integrità o nel dashboard.
 - **Verifica preliminare corrispondenza sito**: quando una pagina corrisponde a più siti onboarded, la verifica preliminare spiega il problema e consente di continuare con uno dei siti corrispondenti.
 - **Suggerimenti per la verifica preliminare del testo alternativo** — Le opportunità di testo alternativo suggerite mostrano il testo alternativo consigliato come suggerimento pronto all&#39;uso, seguito dal motivo del suggerimento quando ne è disponibile uno.
@@ -275,7 +337,7 @@ Le funzionalità contrassegnate **(Accesso anticipato)** sono disponibili su ric
 - **Controlli elenco opportunità**: consente di filtrare e ordinare le opportunità in base all&#39;URL, allo stato di visualizzazione principale, alla priorità o all&#39;ultima versione, di salvare le visualizzazioni nell&#39;URL per la condivisione e di esportare i dati dei suggerimenti in formato CSV.
 - **Controlli flusso di lavoro suggerimenti**: modifica i suggerimenti generati dall&#39;intelligenza artificiale prima della distribuzione, ignora i singoli suggerimenti, ignora le opportunità complete e ripristina quelle ignorate quando diventano di nuovo rilevanti.
 - **Cronologia distribuzione**: esaminare la cronologia della distribuzione in base alla data, distinguere le distribuzioni automatiche dalle modifiche contrassegnate come distribuite manualmente e seguire i collegamenti di richiesta pull per le correzioni basate sul codice.
-- **Integrazioni marchio e Slack**: seleziona un marchio Adobe GenStudio per la generazione di contenuti on-brand e condividi gli aggiornamenti di ottimizzazione pertinenti con un canale Slack configurato.
+- **Integrazioni marchio e Slack**: Select è un marchio Adobe GenStudio per la generazione di contenuti on-brand e condividono aggiornamenti di ottimizzazione pertinenti con un canale Slack configurato.
 
 ## 6-19 agosto 2026
 

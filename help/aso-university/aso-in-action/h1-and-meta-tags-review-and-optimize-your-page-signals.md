@@ -8,7 +8,7 @@ duration: 421
 last-substantial-update: 2026-12-01
 jira: KT-23323
 hide: true
-source-git-commit: fe9e480690b875a6deda9604f1d90850fd3c37a1
+source-git-commit: e89479c4c41b14c5a76a3de855a1a2d788064805
 workflow-type: tm+mt
 source-wordcount: '1764'
 ht-degree: 0%
@@ -77,7 +77,7 @@ La lezione spiega come Adobe Sites Optimizer utilizza i dati di ricerca e le par
 
 Per ogni gruppo pertinente, il sistema seleziona una pagina idonea più adatta. Questo consente di evitare che più pagine competano per lo stesso intento di ricerca. Se non sono disponibili informazioni sufficienti per effettuare una corrispondenza adeguata, è possibile posticipare l’invio di un consiglio.
 
-![Diagramma concettuale del processo di corrispondenza della lezione. I dati di ricerca e parole chiave di Semrush informano i gruppi di query con intento simile. Un gruppo rilevante viene associato a una pagina idonea più adatta. I consigli sono valutati separatamente per H1, tag titolo e meta descrizione, pertanto non tutti i tag devono essere modificati. Un consiglio può essere posticipato se non sono disponibili informazioni sufficienti per una corrispondenza appropriata.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png)
+![Diagramma concettuale del processo di corrispondenza della lezione. I dati di ricerca e parole chiave di Semrush informano i gruppi di query con intento simile. Un gruppo rilevante viene associato a una pagina idonea più adatta. I consigli sono valutati separatamente per H1, tag titolo e meta descrizione, pertanto non tutti i tag devono essere modificati. Un consiglio può essere posticipato se non sono disponibili informazioni sufficienti per una corrispondenza appropriata.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png){width="66%" align="center"}
 
 *La lezione collega l&#39;intento di ricerca a una pagina appropriata, quindi valuta separatamente i consigli per ogni tag.*
 
@@ -95,13 +95,13 @@ La procedura dettagliata utilizza Frescopa Coffee con dati di esempio preparati.
 
 1. **Confronta esistenti e consigli.** Verifica che il testo proposto rifletta l’oggetto, i prodotti e le dichiarazioni della pagina. Una corrispondenza tra parole chiave è utile solo se si adatta al contenuto.
 
-   ![La tabella Correggi metatag confronta i valori esistenti e quelli consigliati per H1, Titolo Meta e Descrizione Meta.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png)
+   ![La tabella Correggi metatag confronta i valori esistenti e quelli consigliati per H1, Titolo Meta e Descrizione Meta.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png){align="center"}
 
    *Confrontare la formulazione esistente con ogni consiglio. Frescopa Coffee ha preparato alcuni dati di esempio, acquisiti alle 05:43 nel video.*
 
 1. **Motivazione di IA per la visualizzazione aperta.** Leggi la spiegazione accanto alla pagina stessa. La motivazione della decisione non è un sostituto della verifica dei fatti.
 
-   ![La finestra a comparsa IA razionale spiega in che modo il titolo proposto rende più espliciti il caffè e i baccelli in sacchetto della pagina mantenendo il nome di Frescopa.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png)
+   ![La finestra a comparsa IA razionale spiega in che modo il titolo proposto rende più espliciti il caffè e i baccelli in sacchetto della pagina mantenendo il nome di Frescopa.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png){align="center"}
 
    *Leggi la motivazione dell’intelligenza artificiale accanto alla pagina prima di accettare la formulazione. Dati di esempio preparati, acquisiti alle 06:01.*
 
@@ -109,7 +109,7 @@ La procedura dettagliata utilizza Frescopa Coffee con dati di esempio preparati.
 
 1. **Scegliere l&#39;azione di completamento appropriata.** Utilizza **Contrassegna come distribuito** solo per registrare una modifica completata altrove. Per applicare le righe approvate tramite una connessione supportata, il flusso di lavoro dimostrato utilizza **Distribuisci all&#39;autore**.
 
-   ![Sono selezionate tre righe di consigli e il pulsante Distribuisci all&#39;authoring è abilitato. Uno stato del banner Simulazione locale: nessuna modifica del sito.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png)
+   ![Sono selezionate tre righe di consigli e il pulsante Distribuisci all&#39;authoring è abilitato. Uno stato del banner Simulazione locale: nessuna modifica del sito.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png){align="center"}
 
    *Select ha rivisto le righe prima di utilizzare Distribuisci per l&#39;authoring. Simulazione locale con dati di esempio preparati, acquisiti alle 06:21: non si sono verificate modifiche al sito. L&#39;aggiornamento dell&#39;origine non comporta la pubblicazione della pagina.*
 
