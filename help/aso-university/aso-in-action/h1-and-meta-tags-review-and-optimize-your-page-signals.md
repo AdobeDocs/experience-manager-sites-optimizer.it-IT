@@ -17,7 +17,7 @@ ht-degree: 0%
 
 Da **Angel Wu**, SEO/GEO Content Strategist
 
->[!VIDEO](https://video.tv.adobe.com/v/3508901/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508907/?captions=ita&learn=on){transcript=true}
 
 Guarda la lezione, quindi utilizza l’articolo seguente per rivedere il flusso di lavoro. La procedura dettagliata utilizza dati di esempio di Frescopa Coffee preparati e distribuzione simulata localmente.
 
