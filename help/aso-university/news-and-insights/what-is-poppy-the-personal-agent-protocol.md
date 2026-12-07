@@ -16,7 +16,7 @@ ht-degree: 0%
 
 Da **Quentin Yacoub**, specialista SEO/GEO
 
->[!VIDEO](https://video.tv.adobe.com/v/3509193/?learn=on&enablevpops){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509200/?captions=ita&learn=on&enablevpops){transcript=true}
 
 Poppy, abbreviazione di Personal Agent Protocol, è uno standard aperto di Meta e Sierra per il funzionamento di un agente personale
 con un&#39;attività per conto di una persona. Un&#39;azienda pubblica un file, poppy.json, in `/.well-known/poppy.json`, in

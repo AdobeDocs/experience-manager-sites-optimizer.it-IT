@@ -16,7 +16,7 @@ ht-degree: 0%
 
 Da **Quentin Yacoub**, specialista SEO/GEO
 
->[!VIDEO](https://video.tv.adobe.com/v/3509194/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509210/?captions=ita&learn=on&enablevpops)
 
 WebMCP è uno standard web proposto che consente a una pagina web di pubblicare strumenti che gli agenti personali possono chiamare direttamente, invece che
 facendo clic sulla pagina nel modo desiderato. È in fase di incubazione nella community W3C Web Machine Learning

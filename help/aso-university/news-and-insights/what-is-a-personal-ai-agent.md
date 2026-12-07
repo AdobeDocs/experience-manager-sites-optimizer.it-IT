@@ -17,7 +17,7 @@ ht-degree: 1%
 
 Da **Quentin Yacoub**, specialista SEO/GEO
 
->[!VIDEO](https://video.tv.adobe.com/v/3509201/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509219/?captions=ita&learn=on&enablevpops)
 
 Un agente di intelligenza artificiale personale è un assistente di intelligenza artificiale che prende un obiettivo da una persona e lo completa sul web per loro. Utilizza il proprio browser per cercare, fare clic e compilare i moduli, e continua a funzionare dopo che la persona ha chiuso l’app. A differenza di un chatbot, che legge le pagine per rispondere a una domanda, un agente gestisce il sito, quindi ha bisogno di un’interfaccia che può utilizzare. Rendere le pagine accessibili è il modo più pratico per prepararsi e le stesse correzioni aiutano anche le persone.
 
