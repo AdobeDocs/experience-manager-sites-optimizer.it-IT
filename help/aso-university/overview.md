@@ -1,10 +1,10 @@
 ---
 title: Adobe Sites Optimizer University
 description: Scopri le funzioni di ottimizzazione del sito web e le nozioni di base sulla SEO (Search Engine Optimization) e come sfruttare le opportunità offerte da Adobe Experience Manager Sites Optimizer, con Sites Optimizer University.
-source-git-commit: 8423651f28742ea9a9e0d70901e7c47d50a1acc2
+source-git-commit: 99ccecc04e1f8e3d78062363c17a97ee7835d12e
 workflow-type: tm+mt
-source-wordcount: '379'
-ht-degree: 3%
+source-wordcount: '513'
+ht-degree: 2%
 ---
 
 # Adobe Sites Optimizer University
@@ -21,13 +21,40 @@ Esplora gli sviluppi nelle funzionalità di ricerca e intelligenza artificiale e
 
 ::::landing-cards-container
 :::card
-![Che cos&#39;è un agente di IA personale?](/help/aso-university/assets/coming-soon.png)
+![Che cos&#39;è un agente di IA personale?](https://images-tv.adobe.com/mpcv3/14180/3509201/d8195c30-94b5-4070-859b-b9dda5515d1d/7c75648993f4437aa7ff255b205827c3_1796409580-1920x1080.jpg)
 
-Che cos’è un agente di IA personale?
+Che cos’è un agente di intelligenza artificiale personale?
 
-Spiega cosa sono gli agenti di intelligenza artificiale personali, come si differenziano dai chatbot e come possono aiutare le persone a completare le attività.
+Scopri come gli agenti di intelligenza artificiale personali interagiscono con i siti web e come prepararsi alle loro visite.
 
-[In arrivo](news-and-insights/what-is-a-personal-ai-agent.md)
+[Guardare](news-and-insights/what-is-a-personal-ai-agent.md)
+:::
+:::card
+![Dashboard di preparazione all&#39;ottimizzazione degli agenti personali](news-and-insights/assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)
+
+Come si ottimizza un sito web per gli agenti di intelligenza artificiale personali?
+
+Scopri come aiutare gli agenti ad accedere, leggere e utilizzare il tuo sito e a verificare se possono completare attività.
+
+[Lettura](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+:::
+:::card
+![Che cos&#39;è Poppy: il protocollo Agente personale?](https://images-tv.adobe.com/mpcv3/14178/3509193/d8195c30-94b5-4070-859b-b9dda5515d1d/0d6e1a65a80a4641bf87e9b6b46e72e8_1796408409-1920x1080.jpg)
+
+Che cos’è Poppy: il protocollo Agente personale?
+
+Scopri come le aziende possono lavorare con gli agenti di intelligenza artificiale personali e come i clienti controllano l’accesso.
+
+[Guardare](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+:::
+:::card
+![Cos&#39;è WebMCP](https://images-tv.adobe.com/mpcv3/14179/3509194/d8195c30-94b5-4070-859b-b9dda5515d1d/66bc7d2d6ac04901b51c0edf1769e5ef_1796409240-1920x1080.jpg)
+
+Cos’è WebMCP
+
+Scopri come i siti web possono esporre gli strumenti che gli agenti possono utilizzare nel browser.
+
+[Guardare](news-and-insights/what-is-webmcp.md)
 :::
 ::::
 
@@ -73,7 +100,7 @@ Spiega lo scopo del testo alternativo e illustra come rivedere i suggerimenti pe
 [In arrivo](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
 :::
 :::card
-![H1 e tag Meta: controlla e ottimizza i segnali di pagina](/help/aso-university/assets/h1-and-meta-tags-review-and-optimize-your-page-signals.jpg)
+![H1 e tag Meta: controlla e ottimizza i segnali di pagina](https://images-tv.adobe.com/mpcv3/14144/3508901/d8195c30-94b5-4070-859b-b9dda5515d1d/b3c66ed2ddb64ab9ba3787374b35dbcd_1796151479-1920x1080.jpg)
 
 Tag H1 e Meta: rivedere e ottimizzare i segnali di pagina
 
