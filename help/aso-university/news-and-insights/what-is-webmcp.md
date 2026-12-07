@@ -218,7 +218,7 @@ forms, in cui uno strumento salva molti passaggi da un agente personale ed evita
 * [WebMCP Explainer, gruppo della community W3C Web Machine Learning](https://github.com/webmachinelearning/webmcp)
 * [WebMCP, Chrome per sviluppatori](https://developer.chrome.com/docs/ai/webmcp)
 * [Strumenti del sito, Informazioni su ChatGPT](https://learn.chatgpt.com/docs/webmcp)
-* [Opportunità problemi di accessibilità, AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [Opportunità problemi di accessibilità, AEM Sites Optimizer](https://experienceleague.adobe.com/it/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 
 ## Informazioni sull’autore
 
