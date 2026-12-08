@@ -10,9 +10,9 @@ topic_v2:
     internal-label: Metadata
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 59c097682899889aa2a5d76333f80cc58e28ff1e
+source-git-commit: d6cc75602d87ab6dd48ec623ba85b8f0cfe7da2a
 workflow-type: tm+mt
-source-wordcount: '389'
+source-wordcount: '391'
 ht-degree: 48%
 ---
 # Verifica preliminare in AEM Sites Optimizer
@@ -25,7 +25,7 @@ ht-degree: 48%
 
 La verifica preliminare in AEM Sites Optimizer consente di convalidare e ottimizzare le pagine prima che vengano pubblicate analizzando il contenuto, la struttura e le opportunità emerse con consigli fruibili. È progettata per autori, marketer e sviluppatori che desiderano garantire pagine di alta qualità, performanti e pronte per la pubblicazione riducendo al contempo la rielaborazione.
 
-Avvia Verifica preliminare dall&#39;ambiente di authoring e seleziona **Analizza pagina** per eseguire i controlli di audit. Un controllo di audit valuta un aspetto della pagina, ad esempio la struttura dei metadati o delle intestazioni, e raggruppa i controlli di audit correlati in categorie, ad esempio **SEO** e **Accessibilità**. Verifica preliminare segnala quindi la percentuale di controlli di audit passati per la pagina, insieme alle opportunità trovate, ovvero gli aspetti specifici che è possibile migliorare, ciascuno con un consiglio actionable.
+Avvia Verifica preliminare dall&#39;ambiente di authoring e seleziona **Analizza pagina** per eseguire i controlli di audit. Un controllo di audit valuta un aspetto della pagina, ad esempio i metadati, la struttura dell&#39;intestazione o il contrasto dei colori, e raggruppa i controlli di audit correlati in categorie, ad esempio **SEO** e **Accessibilità**. Verifica preliminare segnala quindi la percentuale di controlli di audit passati per la pagina, insieme alle opportunità trovate, ovvero gli aspetti specifici che è possibile migliorare, ciascuno con un consiglio actionable.
 
 ## Introduzione alla verifica preliminare
 
