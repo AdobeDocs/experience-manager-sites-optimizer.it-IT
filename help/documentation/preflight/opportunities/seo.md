@@ -5,9 +5,9 @@ badgePreflightSEO: label="Verifica preliminare - SEO" type="Caution" url="./seo.
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '228'
+source-wordcount: '244'
 ht-degree: 0%
 ---
 # Verifica preliminare - Audit SEO
@@ -27,5 +27,6 @@ La categoria SEO include i seguenti audit:
 * [Canonico](./seo/canonical.md) - Esamina il collegamento canonico della pagina.
 * [Dimensione corpo](./seo/body-size.md) - Esamina la quantità di contenuto del corpo nella pagina.
 * [Lorem ipsum](./seo/lorem-ipsum.md) - Rileva il testo segnaposto rimasto nel contenuto.
+* [Ricerca termini](./seo/term-search.md): trova parole e frasi configurate per l&#39;organizzazione o il sito, con sostituzioni facoltative consigliate.
 
 Alcuni di questi controlli di audit includono impostazioni che è possibile modificare per il sito, ad esempio collegamenti da ignorare. Consulta [Impostazioni di verifica preliminare](../audit-settings.md).

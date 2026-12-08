@@ -4,9 +4,9 @@ description: Scopri come configurare i controlli di verifica preliminare per un 
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '2010'
+source-wordcount: '2412'
 ht-degree: 0%
 ---
 # Verifica preliminare impostazioni di controllo
@@ -21,6 +21,7 @@ I seguenti controlli di audit hanno impostazioni:
 |---|---|---|
 | [Collegamenti esterni](./opportunities/seo/external-links.md) | **Domini da ignorare** | I collegamenti a questi domini e ai relativi sottodomini non vengono verificati o segnalati. |
 | [Collegamenti interni](./opportunities/seo/internal-links.md) | **URL da ignorare** | I collegamenti che corrispondono a queste voci non vengono controllati, conteggiati o segnalati. |
+| [Ricerca termine](./opportunities/seo/term-search.md) | **Termini di ricerca** | Trova parole e frasi configurate, con sostituzioni consigliate facoltative. |
 
 ## Apri le impostazioni Verifica preliminare
 
@@ -59,6 +60,7 @@ https://experience.adobe.com/#/@<org>/sites-optimizer/sites/<site id>/settings/p
 |---|---|
 | Collegamenti esterni | `external-links-preflight` |
 | Collegamenti interni | `internal-links-preflight` |
+| **Ricerca termine** | `term-search` |
 
 Senza il parametro `audit`, la pagina si apre con tutti i controlli di audit compressi. Lo stesso accade quando il valore non è nella tabella o quando il controllo di audit non viene eseguito per il sito. In questi casi, la pagina rimuove anche il parametro dall’URL.
 
@@ -96,9 +98,13 @@ La pagina mostra le voci di entrambi gli elenchi in una tabella. La colonna **Am
 
 La colonna successiva, denominata in base all&#39;impostazione, ad esempio **URL da ignorare**, mostra la voce. Se è possibile modificare la voce, la riga include anche i pulsanti di modifica e di rimozione.
 
+Affinché **Domini ignorino** e **URL da ignorare**, si applicano le seguenti regole:
+
 * Una voce per questo sito non può ripetere una voce dell&#39;organizzazione, perché la voce dell&#39;organizzazione si applica già a questo sito. La pagina mostra **Questa voce si applica già all&#39;organizzazione.**
 * Quando si aggiunge una voce dell&#39;organizzazione già presente nell&#39;elenco del sito, la pagina rimuove la voce dall&#39;elenco del sito e ne informa l&#39;utente. Gli elenchi degli altri siti non vengono modificati.
 * Una voce può trovarsi in entrambi gli elenchi se è stata salvata in entrambi in precedenza. Quando è possibile modificare le impostazioni dell&#39;organizzazione e modificare questa voce, la finestra di dialogo inizia da **Organizzazione** e la modifica sostituisce entrambe le copie.
+
+**Termini di ricerca** utilizza colonne separate per **Testo di ricerca** e **Sostituzione consigliata**. Una voce del sito può ripetere un termine di ricerca dell’organizzazione per fornire una sostituzione diversa per quel sito. Vedi [Ricerca termine: termini di ricerca](#term-search-search-terms).
 
 ## Aggiunta, modifica e rimozione di voci
 
@@ -198,3 +204,33 @@ Dopo aver aggiunto una voce, la pagina può mostrare un avviso nella sua riga. U
 La pagina non aggiunge una voce già coperta da una voce più ampia. Ad esempio, `/a` ignora già `/a#top` e `https://www.example.com/a`, pertanto non puoi aggiungerli. Per ignorare solo i collegamenti più stretti, rimuovere prima la voce più ampia.
 
 Per ulteriori informazioni sul controllo di audit, vedere [Controllo dei collegamenti interni](./opportunities/seo/internal-links.md).
+
+## Ricerca termini: termini di ricerca
+
+Il controllo di ricerca dei termini individua le parole e le frasi in **Termini di ricerca** e consiglia la sostituzione configurata per ciascuno di essi. Le impostazioni di **Ricerca termine** vengono visualizzate solo quando il controllo di audit è abilitato per il sito.
+
+### Aggiungi un termine di ricerca
+
+1. [Aprire le impostazioni di verifica preliminare](#open-the-preflight-settings) ed espandere **Ricerca termine**.
+1. In **Termini di ricerca**, seleziona **Aggiungi**.
+1. Immettere **Testo di ricerca**, fino a 200 caratteri. Questo campo è obbligatorio. Gli spazi vuoti iniziali e finali vengono rimossi e gli spazi vuoti consecutivi diventano uno spazio singolo.
+1. Facoltativamente, immettere un **sostituto consigliato**, fino a 500 caratteri. Lascia vuoto questo campo per chiedere agli autori di rivedere il testo corrispondente senza consigliare una formulazione specifica.
+1. Se puoi modificare le impostazioni dell&#39;organizzazione, scegli **Si applica a**: **Questo sito** o **Organizzazione**.
+1. Select **Aggiungi**, quindi **Salva** per il controllo di audit. Quando richiesto, conferma le modifiche a livello di organizzazione.
+
+Ogni elenco supporta fino a 100 termini, pertanto un sito può utilizzare fino a 200 termini negli elenchi del sito e dell&#39;organizzazione. Sostituzione consigliata identica al testo di ricerca dopo il rifiuto della normalizzazione degli spazi. È consentita una sostituzione che modifichi solo le maiuscole, ad esempio `tbd` in `TBD`.
+
+### Combinazione dei termini relativi al sito e all&#39;organizzazione
+
+Il controllo di audit controlla i termini da entrambi gli elenchi. Il testo da cercare viene confrontato indipendentemente dal caso quando si combinano le voci:
+
+* Un termine del sito non incluso nell&#39;elenco organizzazione aggiunge un altro termine da controllare.
+* Una voce del sito con lo stesso testo di ricerca sostituisce la sostituzione consigliata dall&#39;organizzazione quando il sito fornisce una sostituzione.
+* La sostituzione di un sito vuoto consente di mantenere la sostituzione dell&#39;organizzazione. La tabella identifica la sostituzione come ereditata.
+* Se si rimuove una voce del sito, viene ripristinata la voce dell&#39;organizzazione, se presente. Non impedisce all’audit di controllare tale termine dell’organizzazione.
+
+Utilizza i pulsanti Modifica e Rimuovi per modificare le voci esistenti, quindi seleziona **Salva**. Le impostazioni vengono applicate alla successiva esecuzione della verifica preliminare. Select **Rianalizza** per controllare una pagina con i termini salvati.
+
+Non esistono termini incorporati. Se entrambi gli elenchi sono vuoti, un controllo di ricerca dei termini abilitato viene visualizzato come passato perché non c’è nulla da cercare.
+
+Per regole di corrispondenza e indicazioni sulla risoluzione dei risultati, consulta [Controllo ricerca termini](./opportunities/seo/term-search.md).
