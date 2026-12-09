@@ -1,10 +1,10 @@
 ---
 title: Adobe Sites Optimizer University
 description: Scopri le funzioni di ottimizzazione del sito web e le nozioni di base sulla SEO (Search Engine Optimization) e come sfruttare le opportunità offerte da Adobe Experience Manager Sites Optimizer, con Sites Optimizer University.
-source-git-commit: 99ccecc04e1f8e3d78062363c17a97ee7835d12e
+source-git-commit: 9724d0afbf496fe1c98dd1f73e10f6be5e889adf
 workflow-type: tm+mt
-source-wordcount: '513'
-ht-degree: 2%
+source-wordcount: '517'
+ht-degree: 3%
 ---
 
 # Adobe Sites Optimizer University
@@ -27,7 +27,7 @@ Che cos’è un agente di intelligenza artificiale personale?
 
 Scopri come gli agenti di intelligenza artificiale personali interagiscono con i siti web e come prepararsi alle loro visite.
 
-[Guardare](news-and-insights/what-is-a-personal-ai-agent.md)
+[In arrivo](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
 :::card
 ![Dashboard di preparazione all&#39;ottimizzazione degli agenti personali](news-and-insights/assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)
@@ -36,7 +36,7 @@ Come si ottimizza un sito web per gli agenti di intelligenza artificiale persona
 
 Scopri come aiutare gli agenti ad accedere, leggere e utilizzare il tuo sito e a verificare se possono completare attività.
 
-[Lettura](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+[In arrivo](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
 :::
 :::card
 ![Che cos&#39;è Poppy: il protocollo Agente personale?](https://images-tv.adobe.com/mpcv3/14178/3509193/d8195c30-94b5-4070-859b-b9dda5515d1d/0d6e1a65a80a4641bf87e9b6b46e72e8_1796408409-1920x1080.jpg)
@@ -45,7 +45,7 @@ Che cos’è Poppy: il protocollo Agente personale?
 
 Scopri come le aziende possono lavorare con gli agenti di intelligenza artificiale personali e come i clienti controllano l’accesso.
 
-[Guardare](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+[In arrivo](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
 :::
 :::card
 ![Cos&#39;è WebMCP](https://images-tv.adobe.com/mpcv3/14179/3509194/d8195c30-94b5-4070-859b-b9dda5515d1d/66bc7d2d6ac04901b51c0edf1769e5ef_1796409240-1920x1080.jpg)
@@ -54,7 +54,7 @@ Cos’è WebMCP
 
 Scopri come i siti web possono esporre gli strumenti che gli agenti possono utilizzare nel browser.
 
-[Guardare](news-and-insights/what-is-webmcp.md)
+[In arrivo](news-and-insights/what-is-webmcp.md)
 :::
 ::::
 
