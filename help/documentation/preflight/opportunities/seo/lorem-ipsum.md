@@ -5,14 +5,18 @@ badgePreflightSEO: label="Verifica preliminare - SEO" type="Caution" url="../seo
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '448'
 ht-degree: 1%
 ---
 # Verifica preliminare - Audit Lorem ipsum
 
 Il controllo di controllo **Lorem ipsum** rileva il testo segnaposto lasciato nel contenuto della pagina.
+
+>[!NOTE]
+>
+>Il controllo di Lorem ipsum verrà dichiarato obsoleto. Utilizza invece [Controllo ricerca termini](./term-search.md). La ricerca termini deve essere abilitata per il sito prima di utilizzarla. Configurare `lorem ipsum` come termine di ricerca per continuare a verificare la presenza di questa frase segnaposto. Mentre entrambi i controlli di audit sono abilitati, ogni posizione corrispondente viene segnalata sia in **Lorem ipsum** che in **Term search**, fino alla rimozione del controllo Lorem ipsum.
 
 ## Perché è importante
 
@@ -37,7 +41,7 @@ Il controllo di audit cerca la frase &quot;lorem ipsum&quot; in qualsiasi combin
 
 ## Limitazioni note
 
-* **Non viene rilevato solo &quot;lorem ipsum&quot;:** altro testo segnaposto, ad esempio &quot;TBD&quot; o altre parole di riempimento latine senza &quot;lorem ipsum&quot;.
+* **Non viene rilevato solo &quot;lorem ipsum&quot;:** altro testo segnaposto, ad esempio &quot;TBD&quot; o altre parole di riempimento latine senza &quot;lorem ipsum&quot;. Per verificare la presenza di parole e frasi configurate, utilizzare l&#39;[Controllo ricerca termini](./term-search.md).
 * **Evidenzia nella pagina:** non è disponibile per il titolo o i metadati della pagina perché non sono visualizzati nella pagina. Utilizza **Dettagli** e la casella **Elemento** per trovare il testo.
 
 ## Come risolvere
