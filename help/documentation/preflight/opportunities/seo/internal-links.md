@@ -5,9 +5,9 @@ badgePreflightSEO: label="Verifica preliminare - SEO" type="Caution" url="../seo
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: b9b85a69fbf835d4e9e3268803f690b53e1d4e6e
 workflow-type: tm+mt
-source-wordcount: '1406'
+source-wordcount: '1621'
 ht-degree: 0%
 ---
 # Verifica preliminare - Audit dei collegamenti interni
@@ -22,11 +22,16 @@ Un collegamento interno interrotto è un vicolo cieco per il lettore e una scans
 
 L’audit segnala un’opportunità per ogni collegamento interno che presenta uno dei seguenti problemi:
 
-* **Collegamento interrotto:** il collegamento restituisce un errore, ad esempio `Status 403` o `Status 404`, oppure restituisce `Status 500` o `Status 501` dopo un nuovo tentativo di verifica preliminare. Un collegamento che raggiunge l’errore dopo un reindirizzamento viene segnalato nello stesso modo.
+* **Collegamento interrotto:** il collegamento restituisce `Status 404`, `Status 405` o `Status 410` oppure reindirizza in un ciclo o più di 20 volte. Un collegamento che raggiunge uno di questi errori dopo un reindirizzamento viene segnalato nello stesso modo.
 * **Collegamento non sicuro:** il collegamento utilizza `http://` invece di `https://`. Quando funziona la versione protetta dello stesso URL, la verifica preliminare offre il suggerimento.
 * **URL editor:** il collegamento punta a un URL dell&#39;editor di AEM anziché alla pagina del contenuto. Il collegamento funziona durante l’authoring ed è questo che lo rende facile da ignorare, ma ogni visitatore arriva all’interfaccia di authoring. Verifica preliminare suggerisce l’URL del contenuto.
 * **Frammento mancante:** il collegamento punta a un ancoraggio, ad esempio `#pricing`, che non è presente nella pagina di destinazione. La pagina si apre ancora, ma il lettore arriva in cima invece della sezione che intendevi, quindi è meno grave di un collegamento interrotto. Se la pagina presenta lo stesso ancoraggio con maiuscole e minuscole diverse, Verifica preliminare suggerisce l&#39;ancoraggio corretto. Se la pagina di destinazione stessa è danneggiata, viene invece segnalato come **collegamento interrotto**.
-* **Collegamento non verificato:** il controllo è scaduto o ha restituito un errore di rete oppure il collegamento ha continuato a restituire `Status 429` (troppe richieste) o un errore del server diverso da `Status 500` o `Status 501`, ad esempio `Status 503`. La verifica preliminare non è in grado di stabilire se il collegamento funziona, pertanto richiede di controllare il collegamento personalmente anziché segnalarlo come interrotto.
+* **Collegamento non verificato:** La verifica preliminare non è in grado di stabilire se il collegamento funziona, pertanto richiede di controllare personalmente il collegamento anziché segnalarlo come interrotto. Ciò si verifica quando:
+  * Il check-out genera un timeout o un errore di rete.
+  * Il collegamento richiede l&#39;accesso: restituisce `Status 401` o reindirizza alla pagina di accesso.
+  * Il collegamento restituisce `Status 403` (è possibile che non si disponga dell&#39;accesso alla pagina), `Status 429` (troppe richieste) o un errore del server, ad esempio `Status 500` o `Status 503`.
+  * Il controllo di audit termina prima di completare il controllo del collegamento.
+  * La verifica preliminare non richiede il collegamento perché non è sicuro, ad esempio un collegamento a un percorso di sistema di AEM come `/libs`.
 
 Un collegamento che si risolve correttamente non viene contrassegnato, anche quando sono presenti più reindirizzamenti durante il percorso. Non è nemmeno un collegamento che reindirizza a un sito diverso, perché non è più un collegamento interno.
 
@@ -43,11 +48,17 @@ Il controllo di audit ignora due tipi di collegamenti:
 
 ## Controllo dei collegamenti
 
-Il controllo di audit controlla i collegamenti dalla sessione di authoring, in modo da visualizzarli nel modo in cui hai effettuato l’accesso. Una pagina che esiste solo nell’istanza di authoring viene risolta correttamente invece di apparire interrotta. Poiché il sito è in esecuzione e si è connessi, un errore come `Status 403` o `Status 500` indica un problema con la pagina collegata.
+Il controllo di audit controlla i collegamenti dalla sessione di authoring, in modo da visualizzarli nel modo in cui hai effettuato l’accesso. Una pagina che esiste solo nell’istanza di authoring viene risolta correttamente invece di apparire interrotta. Poiché il sito è in esecuzione e si è connessi, un errore come `Status 404` indica un problema con la pagina collegata.
+
+I collegamenti alla pagina che stai modificando, compresi i collegamenti a una sezione della stessa pagina, vengono controllati rispetto alla pagina acquisita dalla verifica preliminare. La verifica preliminare non carica nuovamente la pagina. In un sito Universal Editor, segue il reindirizzamento un collegamento alla pagina che include una voce nel foglio dei reindirizzamenti.
 
 I collegamenti che AEM Link Checker ha già contrassegnato come non validi vengono inclusi nel controllo di audit, anche se l’editor rimuove il collegamento cliccabile dalla pagina. Vengono quindi ricontrollate anziché considerate attendibili, pertanto non viene segnalato un collegamento che da allora ha iniziato a funzionare.
 
-Quando si verifica un timeout, viene riscontrato un errore di rete o viene restituito `Status 429` o un errore del server, la verifica preliminare ritenta il collegamento fino a due volte. Collegamento che funziona in caso di nuovo tentativo non segnalato.
+Ogni collegamento arriva fino a 30 secondi. Un controllo che si interrompe non viene ritentato. Un controllo che raggiunge un errore di rete o un errore del server viene ripetuto una volta. Non è stato segnalato un collegamento che funziona al nuovo tentativo.
+
+Un collegamento che la verifica preliminare non può controllare non interrompe il controllo di audit. Verifica preliminare dei report che si collegano come non verificati e verifica il resto. Il controllo di audit non può essere completato quando la sessione di accesso non è più valida, ad esempio quando ogni collegamento a cui l’istanza di authoring ha risposto ti chiedeva di accedere. Vedi [Audit non completati](../../audit-results.md#audits-that-could-not-be-completed).
+
+Su un sito lento, il controllo di audit può richiedere alcuni minuti. Se il controllo di audit termina, i collegamenti già controllati mantengono i relativi risultati. I collegamenti che non hanno completato il controllo vengono segnalati come non verificati, non come passati.
 
 Viene segnalata un’opportunità per ogni posizione in cui appare un collegamento, quindi un collegamento errato utilizzato in tre punti offre tre istanze da correggere, ciascuna delle quali evidenzia il proprio punto sulla pagina. Quando uno di questi punti presenta più di un problema, la verifica preliminare li mostra insieme su un&#39;unica scheda.
 
