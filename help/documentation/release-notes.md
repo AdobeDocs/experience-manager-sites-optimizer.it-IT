@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 62db8d01393546fd61d7e7307f7fa1d9a5fa07bf
+source-git-commit: 82dab18ce2ef5c3886ef134ad93f639a9c99c9ae
 workflow-type: tm+mt
-source-wordcount: '6220'
+source-wordcount: '6715'
 ht-degree: 1%
 ---
 
@@ -19,13 +19,35 @@ In questa pagina sono documentati gli ultimi aggiornamenti, le nuove funzioni e 
 
 Le funzionalità contrassegnate **(Accesso anticipato)** sono disponibili su richiesta. Contattare il team del proprio account o il Customer Success Engineer per abilitarle per la propria organizzazione.
 
-## 30 novembre - 2 dicembre 2026 {#november-30-december-2-2026}
+## 7-9 dicembre 2026 {#december-7-9-2026}
+
+### Miglioramenti
+
+- **Classificazione dei problemi di accessibilità**: identifica i risultati relativi alle best practice e i problemi che richiedono una revisione manuale quando tali risultati sono disponibili, con etichette coerenti nei dettagli dei problemi, nei report e nelle esportazioni.
+- **Dettagli convalida etichetta ARIA** — Prima della distribuzione, verifica quando le etichette proposte sono state controllate sul sito senza modificarle, anziché in una copia.
+- **Copertura del traffico dell&#39;agente personale (accesso anticipato)** — Esaminare il traffico dell&#39;agente Claude quando disponibile e vedere quando ha avuto inizio il conteggio, senza considerare i giorni non misurati precedenti come traffico zero.
+- **Personal Agent Protocol Traffic Accounting (Early Access)**. I totali del traffico, i tassi di successo e i dettagli del grafico includono ora i controlli dei file di protocollo degli agenti quando vengono conteggiate tali richieste, con le spiegazioni quando contribuiscono solo alcuni controlli degli agenti.
+
+### Correzioni di bug
+
+- Sono state ripristinate le azioni **Visualizza** per Criteri sulla sicurezza dei contenuti, autorizzazioni per il sito Web, vulnerabilità del sito Web e problemi di scripting tra siti.
+- I risultati delle autorizzazioni dei rapporti Approfondimenti ora mostrano gli utenti interessati, i percorsi e le autorizzazioni consigliate, mentre le politiche sulla sicurezza dei contenuti e i risultati di Core Web Vitals mostrano consigli più chiari.
+- I progetti che contengono solo siti ai quali non è più possibile accedere sono nascosti prima che venga aperto il selettore dei progetti o che venga selezionata un&#39;impostazione predefinita.
+- Un errore temporaneo di connessione o server non rimuove più un elemento di navigazione disponibile in Ottimizzazione agenti personali per il resto della sessione.
+- La preparazione dell’agente personale mantiene i controlli quando un sito non può essere raggiunto e distingue i problemi di connessione o certificato dai timeout e dalle richieste bloccate.
+- Personal Agent Readiness non visualizza più date di test successivo non confermate o promette una pianificazione di test settimanale.
+- L’ottimizzazione agente personale mantiene il traffico nascosto quando non è disponibile alcuna attività supportata e mostra le relative schede senza modificare la selezione dopo il caricamento. Le visualizzazioni delle attività, i filtri e i dettagli di distribuzione non causano più salti di pagina o vuoti di grandi dimensioni.
+- Le intestazioni dei controlli del sito agenti personali e i conteggi degli assegni bloccati ora rimangono leggibili a larghezze ridotte.
+- Il traffico degli agenti personali ora mantiene l’intero periodo di registro disponibile quando una sorgente campionata non aggiunge agenti misurati, invece di abbreviare inutilmente la finestra di reporting.
+
+## 30 novembre - 6 dicembre 2026 {#november-30-december-6-2026}
 
 ### Nuove funzioni
 
 - **Anteprima report approfondimenti Sites Optimizer (accesso anticipato)** — Gli utenti di prova possono aprire un report dalla Home per esaminare ulteriori opportunità di ottimizzazione, classificate in base al valore annuale previsto, con indicatori di priorità chiari e riepiloghi di valore compatti.
 - **Aggiornamento contenuto**: confronta il contenuto originale con gli aggiornamenti suggeriti, modifica il testo sostitutivo e distribuisci gli aggiornamenti idonei dopo una verifica dell&#39;accesso alla modifica. Rivedi i suggerimenti ignorati e gli aggiornamenti distribuiti nelle schede dedicate.
 - **Tracciamento dell&#39;avanzamento dei problemi (accesso anticipato)** — Monitora i problemi rimanenti e risolti con l&#39;avanzamento generale e i raggruppamenti per categorie. I totali rimangono stabili quando si cambia tipo di opportunità.
+- **Presentazione della distribuzione di collegamenti interrotti (accesso anticipato)**: seguire una procedura dettagliata interattiva per selezionare le correzioni, esaminare la posizione in cui la distribuzione scrive le modifiche e trovare le correzioni distribuite.
 
 ### Miglioramenti
 
@@ -35,11 +57,18 @@ Le funzionalità contrassegnate **(Accesso anticipato)** sono disponibili su ric
 - **Distribuzione di Call-to-action in AEM Multi-Site Manager (accesso anticipato)**: quando si distribuisce una correzione per un call to action mancante sopra la piega, scegliere la pagina di origine o la copia locale e rivedere le conseguenze dell&#39;ereditarietà e le autorizzazioni di destinazione.
 - **Disponibilità impostazioni verifica preliminare** - Nelle impostazioni ora vengono visualizzati solo i controlli di verifica preliminare abilitati per il sito selezionato. È quindi possibile concentrarsi sui controlli che verranno eseguiti.
 - **Richieste di accesso completo agenti personali** — Gli utenti di prova possono richiedere l&#39;accesso completo all&#39;ottimizzazione agenti personali anche dopo aver contattato le vendite per un&#39;altra funzionalità e vedere chi ha richiesto l&#39;accesso e quando.
+- **Revisione correzioni agenti personali (accesso anticipato)** — Aprire l&#39;opportunità pertinente da un risultato di preparazione e verificare se i suggerimenti si applicano alle relative pagine, altre pagine o correzioni in attesa di un nuovo test.
+- **Guida per il monitoraggio e la risoluzione dei problemi degli agenti personali (accesso anticipato)**: ottieni indicazioni specifiche per le barriere relative al consenso dei cookie e per i contenuti che gli agenti non possono leggere senza JavaScript.
+- **Diagnostica protocollo agente personale (accesso anticipato)** - Identificare l&#39;indirizzo del file di protocollo non riuscito e la posizione in cui la richiesta è stata inviata da un reindirizzamento.
+- **Verifiche di preparazione bloccate (accesso anticipato)** — Verifiche distinte rifiutate dal sito rispetto a verifiche non eseguite, con dettagli utili per risolvere il problema di accesso.
 
 ### Correzioni di bug
 
 - Personal Agent Traffic ora mantiene le misurazioni dai giorni di registro completi quando gli altri giorni sono incompleti, identifica i giorni esclusi e rende accessibili gli avvisi sui dati con un clic, un tocco o una tastiera.
-- Personal Agent Optimization ora nasconde il traffico quando non ha misurazioni o altre attività supportate da mostrare, mantenendo l’attenzione sulla preparazione.
+- Personal Agent Traffic (Traffico agente personale) non segnala più una tendenza verso l’alto o verso il basso guidata da un singolo giorno insolitamente occupato e spiega quando sono disponibili troppe poche visite per mostrare il percorso di un’attività.
+- Le correzioni idonee ai collegamenti interrotti non vengono più bloccate in modo errato dalla distribuzione in Dispatcher.
+- Le pagine dei siti di un progetto non scompaiono più dietro una schermata di caricamento quando l’elenco dei progetti viene aggiornato.
+- Le modifiche di aggiornamento del contenuto ora vengono riaperte con il testo salvato corrente, evitano i falsi avvisi di conflitto e ripristinano correttamente la riscrittura AI quando si ripristina una modifica.
 - La documentazione del Centro assistenza e i collegamenti alle note sulla versione ora si aprono nella lingua selezionata quando è supportata da Experience League.
 - Le etichette di stato dell’ambito di controllo ora vanno a capo invece di essere tagliate.
 
@@ -127,7 +156,7 @@ Le funzionalità contrassegnate **(Accesso anticipato)** sono disponibili su ric
 - Il collegamento Linee guida per l’utente di IA nella divulgazione di IA ora si apre nella lingua selezionata.
 - Gli annunci Novità vengono ora visualizzati in cinese semplificato e tradizionale anziché in inglese.
 - È stato risolto un problema che impediva agli utenti con il ruolo Suggerimento automatico di modificare collegamenti interrotti, testo alternativo e suggerimenti di metadati.
-- Core Web Vitals ora disabilita **Seleziona tutto** quando non è possibile selezionare alcun suggerimento e ne spiega il motivo, anche quando le patch sono disponibili solo per il download.
+- Core Web Vitals ora disabilita **Select all** quando non è possibile selezionare alcun suggerimento e ne spiega il motivo, anche quando le patch sono disponibili solo per il download.
 - Le finestre di dialogo di distribuzione ora rimangono aperte durante l’elaborazione di una richiesta di distribuzione, anziché chiudersi immediatamente.
 - La distribuzione di testo alternativo ora spiega quando la pagina originale non può essere determinata e la destinazione **Source** non è disponibile.
 - In Impostazioni, la copertura dei controlli di audit ora elenca i controlli a catena di reindirizzamento abilitati invece dei controlli di pagina con errore 404 e descrive la sezione come una visualizzazione di sola lettura dei controlli di audit disponibili.
